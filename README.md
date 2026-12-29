@@ -2,7 +2,7 @@
 
 **AI Engineer** focused on **generative AI and cloud on Azure**. I design and build LLM-powered systems end to end — from the agent and its evaluation pipeline to the infrastructure, security and cost model behind it.
 
-📍 Valencia, Spain · Open to remote · [LinkedIn](https://www.linkedin.com/in/ouael-boussiali/) · ouaelbsl@gmail.com
+📍 Valencia, Spain · Open to remote · [Portfolio](https://ouaelboussiali.vercel.app/en/) · [LinkedIn](https://www.linkedin.com/in/ouael-boussiali/) · ouaelbsl@gmail.com
 
 ### What I work on
 
